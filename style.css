@@ -1,0 +1,92 @@
+/* =========================================
+   Opdracht 5 - Bubbles
+   Elke class beschrijft WAT hij doet, zodat je hem
+   op meerdere elementen opnieuw kunt gebruiken.
+   ========================================= */
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    /* Donkerblauwe achtergrond met lichtere cirkel in het midden */
+    background: radial-gradient(circle at center, #134288 0%, #0a2456 45%, #050a24 100%);
+    background-attachment: fixed;
+}
+
+/* ---------- De container ---------- */
+.bubble-container {
+    position: relative;      /* referentiepunt voor .bottom-right */
+    width: 50%;
+    min-height: 250vh;       /* hoog genoeg om te kunnen scrollen */
+    margin: 0 auto;
+    padding: 20px 0;
+    border: 1px solid #5a1a3a;
+}
+
+/* ---------- Een bubbel ---------- */
+.bubble {
+    width: 140px;
+    margin: 0 0 40px 25%;
+    padding: 15px;
+    font-weight: bold;
+    color: #222;
+    background-color: #eee;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* ---------- 1. Scrollt mee met de pagina ---------- */
+/* fixed: blijft op dezelfde plek in het scherm staan.
+   top en left geven ruimte tot de rand van de browser. */
+.scroll-with-page {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    margin: 0;
+    z-index: 10;
+}
+
+/* ---------- 2. Teller rechtsboven ---------- */
+/* relative: de teller wordt binnen deze bubbel gepositioneerd */
+.has-counter {
+    position: relative;
+}
+
+/* Het rode bolletje. translate(50%, -50%) zet het midden
+   van het bolletje precies op de hoek van de bubbel. */
+.counter {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 16px;
+    height: 16px;
+    background-color: #e00;
+    border-radius: 50%;
+    transform: translate(50%, -50%);
+}
+
+/* ---------- 3. Rechtsonder in de container ---------- */
+/* absolute: geplaatst ten opzichte van .bubble-container
+   (die heeft position: relative) */
+.bottom-right {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    margin: 0;
+}
+
+/* ---------- 4. Plakt tegen de bovenkant ---------- */
+/* sticky: scrollt eerst gewoon mee, en blijft dan
+   bovenin het scherm hangen zolang de container in beeld is */
+.stick-to-top {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+}
+
+/* ---------- 5. Een beetje naar rechts ---------- */
+/* relative + left: schuift de bubbel op ten opzichte van
+   waar hij normaal zou staan, zonder de rest te verplaatsen */
+.nudge-right {
+    position: relative;
+    left: 85px;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="nl">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Opdracht 5 - Bubbles</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+        />
+        <!-- Eigen stijl NA Bootstrap -->
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- 1. Scrollt mee met de pagina: altijd op dezelfde plek in beeld -->
+        <div class="bubble scroll-with-page">I scroll with the page!</div>
+
+        <!-- De container is position: relative, zodat bubbel 3 daarin
+             rechtsonder geplaatst kan worden -->
+        <div class="bubble-container">
+
+            <!-- 2. Heeft een kleine teller rechtsboven in de bubbel -->
+            <div class="bubble has-counter">
+                I have a little counter at the top right.
+                <span class="counter"></span>
+            </div>
+
+            <!-- 3. Rechtsonder in de bubble-container -->
+            <div class="bubble bottom-right">I am positioned bottom right of the container</div>
+
+            <!-- 4. Scrollt normaal, maar blijft plakken tegen de bovenkant van het scherm -->
+            <div class="bubble stick-to-top">I scroll with the page when I reach the top.</div>
+
+            <!-- 5. Staat een klein beetje naar rechts -->
+            <div class="bubble nudge-right">I am a little to the right.</div>
+
+        </div>
+    </body>
+</html>
